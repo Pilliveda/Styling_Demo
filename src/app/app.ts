@@ -1,9 +1,11 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { StyledCard } from "./styled-card/styled-card";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+    standalone: true,
+  imports: [RouterOutlet, StyledCard],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
